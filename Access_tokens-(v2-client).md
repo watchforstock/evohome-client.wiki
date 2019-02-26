@@ -5,6 +5,7 @@ There is a way to save & restore `access_token`s and `refresh_token`s without re
 ```python
 # Evohome 2 example
 from evohomeclient2 import EvohomeClient
+
 c = EvohomeClient(username, password)
 
 # Save these...
