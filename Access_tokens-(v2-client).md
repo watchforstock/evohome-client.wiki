@@ -1,5 +1,5 @@
 ## Authentication & Authorization (access_tokens) with v2 client
-There is a way to save & restore `access_token`s and `refresh_token`s with re-authenticating.
+There is a way to save & restore `access_token`s and `refresh_token`s without re-authenticating.
 
 ## Example
 ```python
