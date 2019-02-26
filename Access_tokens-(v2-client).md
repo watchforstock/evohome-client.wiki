@@ -1,5 +1,7 @@
 ## Authentication & Authorization (access_tokens) with v2 client
+There is a way to save & restore `access_token`s and `refresh_token`s with re-authenticating.
 
+## Example
 ```python
 # Evohome 2 example
 from evohomeclient2 import EvohomeClient
