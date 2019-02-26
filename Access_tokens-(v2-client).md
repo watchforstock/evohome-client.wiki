@@ -21,7 +21,7 @@ d = EvohomeClient(username, password, refresh_token=refresh_token,
 
 For the v2 client, there are two things worth understanding.
 
-a) Whenever a call is made to Honeywell's servers (i.e. by using any **EvohomeClient2 **method), the `auth_token`, if provided, will be used rather than generating a new one.  This can happen without validating the user's credentials.
+a) Whenever a call is made to Honeywell's servers (i.e. by using any **EvohomeClient2** method), the `auth_token`, if provided, will be used rather than generating a new one.  This can happen without validating the user's credentials.
 
 A new _authorization_ token will automatically be requested if the old one is invalid, and whenever it has expired. For this to happen, there needs to be a valid set of credentials identifying the user's account..
 
