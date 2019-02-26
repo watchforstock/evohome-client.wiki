@@ -1,4 +1,4 @@
-# Authentication & Authorization (access_tokens) with v2 client
+## Authentication & Authorization (access_tokens) with v2 client
 
 For the v2 client, there are two things worth understanding.
 
