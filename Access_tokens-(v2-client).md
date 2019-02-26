@@ -1,5 +1,22 @@
 ## Authentication & Authorization (access_tokens) with v2 client
 
+```python
+# Evohome 2 example
+from evohomeclient2 import EvohomeClient
+c = EvohomeClient(username, password)
+
+# Save these...
+refresh_token = c.refresh_token 
+access_token = c.access_token
+access_token_expires = c.access_token_expires
+
+c = None
+
+# ...and restore later
+d = EvohomeClient(username, password, refresh_token=refresh_token,
+                  access_token=access_token, access_token_expires=access_token_expires)
+```
+
 For the v2 client, there are two things worth understanding.
 
 a) Whenever a call is made to Honeywell's servers (i.e. by using any **EvohomeClient2 **method), the `auth_token`, if provided, will be used rather than generating a new one.  This can happen without validating the user's credentials.
