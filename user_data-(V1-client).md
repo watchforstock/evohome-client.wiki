@@ -37,7 +37,7 @@ with io.open(session_id, "wb") as f:
 ## Further detail
 For the V1 client, the following is worth understanding.
 
-#### Authorization (`sessionId`)
+#### Authentication
 After an initial successful username/password authentication a `sessionId` is returned which is used for the following API calls so that consecutive calls can be made without performing re-authentication every time. This `sessionId` lasts for 15 minutes from the time of last use so as long as API calls are made at least this often the same session can be maintained without re-authenticating.
 
 The `sessionId` and other state data required to save the session for re-use are stored in the EvohomeClient user_data dictionary, eg client.user_data in the example code shown. This can be saved to disk for example by converting it to json as shown in the example code.
