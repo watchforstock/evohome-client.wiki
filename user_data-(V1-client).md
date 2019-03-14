@@ -28,6 +28,7 @@ try:
         print(device)
 except Exception as error:
     sys.stderr.write('Connection failed: ' + str(error) + '\n')
+    exit(1)
 
 # save session-id so we don't need to re-authenticate every polling cycle.
 with io.open(session_id, "wb") as f:
