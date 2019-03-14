@@ -40,7 +40,7 @@ For the V1 client, the following is worth understanding.
 #### Authentication
 After an initial successful username/password authentication a `sessionId` is returned which is used for the following API calls so that consecutive calls can be made without performing re-authentication every time. This `sessionId` lasts for 15 minutes from the time of last use so as long as API calls are made at least this often the same session can be maintained without re-authenticating.
 
-The `sessionId` and other state data required to save the session for re-use are stored in the EvohomeClient user_data dictionary, eg client.user_data in the example code shown. This can be saved to disk for example by converting it to json as shown in the example code.
+The `sessionId` and other state data required to save the session for re-use are stored in the EvohomeClient() user_data dictionary, eg client.user_data in the example code shown. This can be saved to disk for example by converting it to json as shown in the example code.
 
 The dictionary will not be populated immediately after the initial EvohomeClient() call, rather after API requests are made such as iterating over client.temperatures() so API calls must be made first before attempting to save client.user_data. Before terminating your script you should save user_data to disk or elsewhere and attempt to restore it next time. If you cannot restore it user_data should be passed but set to None.
 
