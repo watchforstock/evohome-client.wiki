@@ -1,5 +1,5 @@
 ## Authentication & Authorization with the V1 client
-To avoid `HTTP_429_TOO_MANY_REQUESTS` (authentication rate limit exceeded) errors it is now possible to save and restored the SessionId without re-authenticating.
+To avoid `HTTP_429_TOO_MANY_REQUESTS` (authentication rate limit exceeded) errors it's now possible to save and restore the SessionId without re-authenticating.
 
 #### Example
 ```python
