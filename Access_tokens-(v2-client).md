@@ -43,8 +43,6 @@ d = EvohomeClient(username, "bad-password", refresh_token=refresh_token,
 #### Multiple Sessions per User account
 It is possible to have multiple instances of the **EvohomeClient2**, and special consideration needs to be taken if they are using the same user account (i.e. the same username/password).
 
-Notably, the `refresh_token` is refreshed every time a new `access_token` is created.  
-
-Thus, the two instances of the client cannot easily 'share' a `refresh_token`; when it is used by one, the other will instantly have an out-of-date token.
+Notably, the `refresh_token` is refreshed every time a new `access_token` is created. Thus, the two instances of the client cannot easily 'share' a `refresh_token`; when it is used by one, the other will instantly have an out-of-date token.
 
 You _could_ pass tokens (any of the above tokens) from one to the other, butthere is no supported method for this in the client.  It _may_ be easier to create an instance of the client only once, and pass the reference of that around your consuming apps as required.
